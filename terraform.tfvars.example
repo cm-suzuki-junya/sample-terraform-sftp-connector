@@ -1,0 +1,9 @@
+# Transfer Connector Configuration
+connector_name = "dev-transfer-connector"
+
+# SFTP Server Configuration
+sftp_host = "your.sftp.server.com"
+sftp_port = 22
+
+# Existing Secrets Manager secret ARN containing SFTP credentials
+user_secret_id = "arn:aws:secretsmanager:region:account-id:secret:your-secret-name"
